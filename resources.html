@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources & Tools | The Path to Becoming a Professional Pilot</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <span>The Path to Becoming a Professional Pilot</span>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="roadmap.html">Training Roadmap</a></li>
+          <li><a href="costs.html">Costs & Financing</a></li>
+          <li><a href="aircraft.html">Aircraft Basics</a></li>
+          <li><a href="safety.html">Aviation Safety</a></li>
+          <li><a href="careers.html">Career Pathways</a></li>
+          <li><a class="active" href="resources.html">Resources & Tools</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <h1>Resources & Tools</h1>
+      <p>Official FAA links, training tools, and planning resources.</p>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- TRAINING PLAN BUILDER -->
+  <section class="card">
+    <h2>Training Plan Builder</h2>
+    <p>Enter your information and get a simple next-step plan.</p>
+
+    <form id="trainingForm">
+
+      <label>Name (optional):</label><br>
+      <input type="text" id="name"><br><br>
+
+      <label>Current Level:</label><br>
+      <select id="level">
+        <option value="zero">Zero Time</option>
+        <option value="student">Student Pilot</option>
+        <option value="ppl">Private Pilot</option>
+        <option value="instrument">Instrument Rated</option>
+        <option value="commercial">Commercial Pilot</option>
+      </select><br><br>
+
+      <label>Goal:</label><br>
+      <select id="goal">
+        <option value="airline">Airline Pilot</option>
+        <option value="corporate">Corporate / Charter</option>
+        <option value="hobby">Personal Flying</option>
+      </select><br><br>
+
+      <label>Hours Available Per Week:</label><br>
+      <input type="number" id="hours" min="1" max="40" value="2">
+
+      <label>Monthly Budget:</label><br>
+      <select id="budget">
+        <option value="low">Low ($800–$1,500)</option>
+        <option value="medium">Medium ($1,500–$3,000)</option>
+        <option value="high">High ($3,000+)</option>
+      </select><br><br>
+
+      <button type="submit">Generate Plan</button>
+
+    </form>
+
+    <div id="planOutput" style="margin-top:15px;"></div>
+  </section>
+
+
+  <!-- FAA OFFICIAL LINKS -->
+  <section class="card">
+    <h2>Official FAA Resources</h2>
+
+    <ul>
+      <li>
+        <a href="https://medxpress.faa.gov/" target="_blank" rel="noopener">
+          FAA MedXPress (Medical Application)
+        </a>
+      </li>
+      <li>
+        <a href="https://iacra.faa.gov/" target="_blank" rel="noopener">
+          IACRA (Certificate Application System)
+        </a>
+      </li>
+      <li>
+        <a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation" target="_blank" rel="noopener">
+          FAA Handbooks (PHAK, AFH, etc.)
+        </a>
+      </li>
+      <li>
+        <a href="https://www.faasafety.gov/" target="_blank" rel="noopener">
+          FAA Safety Team (FAASTeam)
+        </a>
+      </li>
+      <li>
+        <a href="https://www.faasafety.gov/WINGS/pub/default.aspx" target="_blank" rel="noopener">
+          WINGS Program
+        </a>
+      </li>
+    </ul>
+  </section>
+
+
+  <!-- WEATHER TOOLS -->
+  <section class="card">
+    <h2>Weather Tools</h2>
+
+    <ul>
+      <li>
+        <a href="https://aviationweather.gov/" target="_blank" rel="noopener">
+          AviationWeather.gov (Official FAA Weather)
+        </a>
+      </li>
+      <li>
+        <a href="https://www.1800wxbrief.com/" target="_blank" rel="noopener">
+          1800WXBRIEF (Leidos Flight Service)
+        </a>
+      </li>
+      <li>
+        ForeFlight (iPad app)
+      </li>
+    </ul>
+  </section>
+
+
+  <!-- STUDY & WRITTEN PREP -->
+  <section class="card">
+    <h2>Study & Written Test Prep</h2>
+
+    <ul>
+      <li>Sporty’s Online Ground School</li>
+      <li>King Schools</li>
+      <li>Gleim Test Prep</li>
+      <li>FAA Pilot’s Handbook of Aeronautical Knowledge (PHAK)</li>
+      <li>FAA Airplane Flying Handbook (AFH)</li>
+    </ul>
+  </section>
+
+
+  <!-- LOGBOOK & TRACKING -->
+  <section class="card">
+    <h2>Logbooks & Tracking</h2>
+
+    <ul>
+      <li>ForeFlight Logbook</li>
+      <li>LogTen Pro</li>
+      <li>Traditional paper logbook</li>
+    </ul>
+
+    <p class="notice">
+      Keep your logbook clean and organized from day one.
+      Airlines and employers care about documentation.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 The Path to Becoming a Professional Pilot | Educational Project</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
